@@ -1,0 +1,16 @@
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\obj\Release\SaeSync.Cliente.csproj.AssemblyReference.cache
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\obj\Release\SaeSync.Cliente.csproj.CoreCompileInputs.cache
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Cliente.exe.config
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Cliente.exe
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Cliente.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Entity.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Process.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.DataAceess.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Entity.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Process.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.Process.dll.config
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.DataAceess.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\bin\Release\SaeSync.DataAceess.dll.config
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\obj\Release\SaeSync..6769B138.Up2Date
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\obj\Release\SaeSync.Cliente.exe
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Cliente\obj\Release\SaeSync.Cliente.pdb

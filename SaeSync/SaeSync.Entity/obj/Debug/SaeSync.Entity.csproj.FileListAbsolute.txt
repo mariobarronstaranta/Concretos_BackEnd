@@ -1,0 +1,6 @@
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Entity\bin\Debug\SaeSync.Entity.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Entity\bin\Debug\SaeSync.Entity.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Entity\obj\Debug\SaeSync.Entity.csproj.AssemblyReference.cache
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Entity\obj\Debug\SaeSync.Entity.csproj.CoreCompileInputs.cache
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Entity\obj\Debug\SaeSync.Entity.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.Entity\obj\Debug\SaeSync.Entity.pdb

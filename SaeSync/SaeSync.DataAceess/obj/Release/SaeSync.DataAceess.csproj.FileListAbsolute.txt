@@ -1,0 +1,10 @@
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\obj\Release\SaeSync.DataAceess.csproj.AssemblyReference.cache
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\obj\Release\SaeSync.DataAceess.csproj.CoreCompileInputs.cache
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\bin\Release\SaeSync.DataAceess.dll.config
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\bin\Release\SaeSync.DataAceess.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\bin\Release\SaeSync.DataAceess.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\bin\Release\SaeSync.Entity.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\bin\Release\SaeSync.Entity.pdb
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\obj\Release\SaeSync..05D0AD77.Up2Date
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\obj\Release\SaeSync.DataAceess.dll
+C:\Users\mbarron\Downloads\Sincronizacion\Sync_aspel\SaeSync\SaeSync.DataAceess\obj\Release\SaeSync.DataAceess.pdb

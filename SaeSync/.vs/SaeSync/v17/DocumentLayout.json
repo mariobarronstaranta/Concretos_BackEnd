@@ -1,0 +1,346 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|c:\\users\\mbarron\\downloads\\sincronizacion\\sync_aspel\\saesync\\saesync.clientecb3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|solutionrelative:saesync.clientecb3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.clientecb3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|solutionrelative:saesync.clientecb3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C33E2608-2881-41BD-B04A-23CB51DED1A2}|SaeSync.DataAceess\\SaeSync.DataAceess.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.dataaceess\\daosync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C33E2608-2881-41BD-B04A-23CB51DED1A2}|SaeSync.DataAceess\\SaeSync.DataAceess.csproj|solutionrelative:saesync.dataaceess\\daosync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.process\\synccustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|solutionrelative:saesync.process\\synccustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97AEADB1-60D8-43AB-BA4C-DD66F161727A}|SaeSync.Entity\\SaeSync.Entity.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.entity\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97AEADB1-60D8-43AB-BA4C-DD66F161727A}|SaeSync.Entity\\SaeSync.Entity.csproj|solutionrelative:saesync.entity\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.clientecb3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|solutionrelative:saesync.clientecb3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C33E2608-2881-41BD-B04A-23CB51DED1A2}|SaeSync.DataAceess\\SaeSync.DataAceess.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.dataaceess\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C33E2608-2881-41BD-B04A-23CB51DED1A2}|SaeSync.DataAceess\\SaeSync.DataAceess.csproj|solutionrelative:saesync.dataaceess\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.process\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|solutionrelative:saesync.process\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.clientecb3\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|solutionrelative:saesync.clientecb3\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.process\\sycremisiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|solutionrelative:saesync.process\\sycremisiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.clientecb3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DECC32E5-D9D7-43DC-AF77-CF4916BFF9B0}|SaeSync.ClienteCB3\\SaeSync.ClienteCB3.csproj|solutionrelative:saesync.clientecb3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97AEADB1-60D8-43AB-BA4C-DD66F161727A}|SaeSync.Entity\\SaeSync.Entity.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.entity\\customer_cb3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97AEADB1-60D8-43AB-BA4C-DD66F161727A}|SaeSync.Entity\\SaeSync.Entity.csproj|solutionrelative:saesync.entity\\customer_cb3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EE354C-4EA8-431F-8F8B-A2E1CDFE39D2}|SaeSync.WSRemisiones\\SaeSync.WSRemisiones.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.wsremisiones\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02EE354C-4EA8-431F-8F8B-A2E1CDFE39D2}|SaeSync.WSRemisiones\\SaeSync.WSRemisiones.csproj|solutionrelative:saesync.wsremisiones\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F1893B-395B-4ACC-BCEE-FD3B323C5410}|SaeSync.Cliente\\SaeSync.Cliente.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.cliente\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F1893B-395B-4ACC-BCEE-FD3B323C5410}|SaeSync.Cliente\\SaeSync.Cliente.csproj|solutionrelative:saesync.cliente\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EE354C-4EA8-431F-8F8B-A2E1CDFE39D2}|SaeSync.WSRemisiones\\SaeSync.WSRemisiones.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.wsremisiones\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02EE354C-4EA8-431F-8F8B-A2E1CDFE39D2}|SaeSync.WSRemisiones\\SaeSync.WSRemisiones.csproj|solutionrelative:saesync.wsremisiones\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C33E2608-2881-41BD-B04A-23CB51DED1A2}|SaeSync.DataAceess\\SaeSync.DataAceess.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.dataaceess\\dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C33E2608-2881-41BD-B04A-23CB51DED1A2}|SaeSync.DataAceess\\SaeSync.DataAceess.csproj|solutionrelative:saesync.dataaceess\\dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4206D25B-56A0-4429-8528-8E7FB1082A5F}|SyncAspelSP\\SyncAspelSP.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\syncaspelsp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4206D25B-56A0-4429-8528-8E7FB1082A5F}|SyncAspelSP\\SyncAspelSP.csproj|solutionrelative:syncaspelsp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4206D25B-56A0-4429-8528-8E7FB1082A5F}|SyncAspelSP\\SyncAspelSP.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\syncaspelsp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4206D25B-56A0-4429-8528-8E7FB1082A5F}|SyncAspelSP\\SyncAspelSP.csproj|solutionrelative:syncaspelsp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8D6D2D-6014-4CC8-B54E-F6084188EF57}|SaeSync.WinService\\SaeSync.WinService.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.winservice\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8D6D2D-6014-4CC8-B54E-F6084188EF57}|SaeSync.WinService\\SaeSync.WinService.csproj|solutionrelative:saesync.winservice\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\saesync.process\\xmlporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2BBDD8F-A2C4-4324-AD8D-D6012BA56EF9}|SaeSync.Process\\SaeSync.Process.csproj|solutionrelative:saesync.process\\xmlporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\Form1.cs",
+              "RelativeDocumentMoniker": "SaeSync.ClienteCB3\\Form1.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\Form1.cs [Design]",
+              "RelativeToolTip": "SaeSync.ClienteCB3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T23:21:55.709Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\Form1.cs",
+              "RelativeDocumentMoniker": "SaeSync.ClienteCB3\\Form1.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\Form1.cs",
+              "RelativeToolTip": "SaeSync.ClienteCB3\\Form1.cs",
+              "ViewState": "AQIAAJoAAAAAAAAAAAAwwJQAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T21:20:04.846Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Entity\\Order.cs",
+              "RelativeDocumentMoniker": "SaeSync.Entity\\Order.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Entity\\Order.cs",
+              "RelativeToolTip": "SaeSync.Entity\\Order.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAB8AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:41:59.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfigReader.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\ConfigReader.cs",
+              "RelativeDocumentMoniker": "SaeSync.ClienteCB3\\ConfigReader.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\ConfigReader.cs",
+              "RelativeToolTip": "SaeSync.ClienteCB3\\ConfigReader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T21:54:07.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\App.config",
+              "RelativeDocumentMoniker": "SaeSync.ClienteCB3\\App.config",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\App.config",
+              "RelativeToolTip": "SaeSync.ClienteCB3\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-13T21:15:03.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DAOSYNC.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.DataAceess\\DAOSYNC.cs",
+              "RelativeDocumentMoniker": "SaeSync.DataAceess\\DAOSYNC.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.DataAceess\\DAOSYNC.cs",
+              "RelativeToolTip": "SaeSync.DataAceess\\DAOSYNC.cs",
+              "ViewState": "AQIAAAABAAAAAAAAAAAUwBMBAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T02:03:01.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SycRemisiones.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\SycRemisiones.cs",
+              "RelativeDocumentMoniker": "SaeSync.Process\\SycRemisiones.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\SycRemisiones.cs",
+              "RelativeToolTip": "SaeSync.Process\\SycRemisiones.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAADgvxcAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T15:17:12.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SyncCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\SyncCustomer.cs",
+              "RelativeDocumentMoniker": "SaeSync.Process\\SyncCustomer.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\SyncCustomer.cs",
+              "RelativeToolTip": "SaeSync.Process\\SyncCustomer.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAUwBAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T17:25:42.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.DataAceess\\App.config",
+              "RelativeDocumentMoniker": "SaeSync.DataAceess\\App.config",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.DataAceess\\App.config",
+              "RelativeToolTip": "SaeSync.DataAceess\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABpAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-14T01:26:21.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\App.config",
+              "RelativeDocumentMoniker": "SaeSync.Process\\App.config",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\App.config",
+              "RelativeToolTip": "SaeSync.Process\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-14T01:27:01.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\Program.cs",
+              "RelativeDocumentMoniker": "SaeSync.ClienteCB3\\Program.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.ClienteCB3\\Program.cs",
+              "RelativeToolTip": "SaeSync.ClienteCB3\\Program.cs",
+              "ViewState": "AQIAAAkAAABwZ2ZmZmYEwAsAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T01:37:15.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer_CB3.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Entity\\Customer_CB3.cs",
+              "RelativeDocumentMoniker": "SaeSync.Entity\\Customer_CB3.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Entity\\Customer_CB3.cs",
+              "RelativeToolTip": "SaeSync.Entity\\Customer_CB3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T23:46:07.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Service1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.WSRemisiones\\Service1.cs",
+              "RelativeDocumentMoniker": "SaeSync.WSRemisiones\\Service1.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.WSRemisiones\\Service1.cs [Design]",
+              "RelativeToolTip": "SaeSync.WSRemisiones\\Service1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T17:52:54.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DAO.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.DataAceess\\DAO.cs",
+              "RelativeDocumentMoniker": "SaeSync.DataAceess\\DAO.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.DataAceess\\DAO.cs",
+              "RelativeToolTip": "SaeSync.DataAceess\\DAO.cs",
+              "ViewState": "AQIAAIgBAAAAZmZmZuYtwBQCAABaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T01:55:00.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Service1.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.WSRemisiones\\Service1.cs",
+              "RelativeDocumentMoniker": "SaeSync.WSRemisiones\\Service1.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.WSRemisiones\\Service1.cs",
+              "RelativeToolTip": "SaeSync.WSRemisiones\\Service1.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAACQAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T17:52:56.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Cliente\\Program.cs",
+              "RelativeDocumentMoniker": "SaeSync.Cliente\\Program.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Cliente\\Program.cs",
+              "RelativeToolTip": "SaeSync.Cliente\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T17:54:37.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SyncAspelSP\\Program.cs",
+              "RelativeDocumentMoniker": "SyncAspelSP\\Program.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SyncAspelSP\\Program.cs",
+              "RelativeToolTip": "SyncAspelSP\\Program.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAAB8AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T14:27:16.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SyncAspelSP\\App.config",
+              "RelativeDocumentMoniker": "SyncAspelSP\\App.config",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SyncAspelSP\\App.config",
+              "RelativeToolTip": "SyncAspelSP\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABrAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-08-22T16:03:15.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Service1.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.WinService\\Service1.cs",
+              "RelativeDocumentMoniker": "SaeSync.WinService\\Service1.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.WinService\\Service1.cs",
+              "RelativeToolTip": "SaeSync.WinService\\Service1.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAACwAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-23T21:20:11.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "XMLPorte.cs",
+              "DocumentMoniker": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\XMLPorte.cs",
+              "RelativeDocumentMoniker": "SaeSync.Process\\XMLPorte.cs",
+              "ToolTip": "C:\\Users\\mbarron\\Downloads\\Sincronizacion\\Sync_aspel\\SaeSync\\SaeSync.Process\\XMLPorte.cs",
+              "RelativeToolTip": "SaeSync.Process\\XMLPorte.cs",
+              "ViewState": "AQIAAKIAAAAAAAAAAAAowKoAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T22:08:13.364Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
